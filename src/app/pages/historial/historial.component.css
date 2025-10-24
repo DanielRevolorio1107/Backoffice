@@ -104,6 +104,11 @@
   border-top: 1px solid rgba(255,255,255,.08);
 }
 
+.panel__footer .actions {
+  display: flex;
+  gap: .75rem;
+  justify-content: flex-end; 
+}
 
 .btn {
   background: #2563eb; border: none; border-radius: 10px;

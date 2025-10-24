@@ -40,6 +40,10 @@
   </div>
 
   <footer class="panel__footer">
-    <button class="btn" (click)="generarReporte()">Generar reporte</button>
+     <div class="actions">
+    <button class="btn" type="button" (click)="goTo('/seleccion')">Ir al Tablero</button>
+  <button class="btn btn-ghost" type="button" (click)="goTo('/perfil')">Perfil</button>
+  <button class ="btn btn-ghost" type="button" (click)="generarReporte()">Generar Reporte</button>
+  </div>
   </footer>
 </section>

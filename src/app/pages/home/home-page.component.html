@@ -12,6 +12,8 @@
     >
       Ayuda / Atajos
     </button>
+
+    
   </div>
 </header>
 
@@ -306,7 +308,36 @@
 
 <footer class="sb-bottom" aria-label="Acción global">
   <div class="sb-controls">
+    <!-- Navegación -->
+    <a
+      class="btn"
+      routerLink="/historial"
+      routerLinkActive="is-active"
+      #rlaHist="routerLinkActive"
+      [attr.aria-current]="rlaHist.isActive ? 'page' : null"
+      title="Ir a Historial"
+      aria-label="Ir a la vista de Historial"
+    >
+      Historial
+    </a>
+
+    <a
+      class="btn"
+      routerLink="/perfil"
+      routerLinkActive="is-active"
+      #rlaPerf="routerLinkActive"
+      [attr.aria-current]="rlaPerf.isActive ? 'page' : null"
+      title="Ir a Perfil"
+      aria-label="Ir a la vista de Perfil"
+    >
+      Perfil
+    </a>
+
+    <!-- Acciones del partido -->
     <button type="button" class="btn" (click)="finish()" title="Finalizar partido">Finalizar</button>
-    <button type="button" class="btn btn-ghost" (click)="hardReset()" title="Reiniciar completamente el partido">Reiniciar partido</button>
+    <button type="button" class="btn btn-ghost" (click)="hardReset()" title="Reiniciar completamente el partido">
+      Reiniciar partido
+    </button>
   </div>
 </footer>
+

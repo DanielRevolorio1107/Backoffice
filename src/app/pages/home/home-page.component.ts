@@ -6,7 +6,7 @@ import { Cuarto, Itabler } from '../../core/interfaces/models';
 import { TableroService } from '../../core/services/tablero.service';
 import { LocalidadService } from '../../core/services/localidad.service';
 import { CuartoService } from '../../core/services/cuarto.service';
-import { Router } from '@angular/router';
+import { Router, RouterLink, RouterLinkActive } from '@angular/router';
 
 type ResultadoState = {
   locNombre: string;
@@ -17,7 +17,7 @@ type ResultadoState = {
 @Component({
   standalone: true,
   selector: 'app-home-page',
-  imports: [CommonModule, FormsModule],
+  imports: [CommonModule, FormsModule, RouterLink, RouterLinkActive],
   templateUrl: './home-page.component.html',
   styleUrls: ['./home-page.component.css']
 })
